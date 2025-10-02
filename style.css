@@ -1,0 +1,81 @@
+
+body {
+  font-family: Arial, sans-serif;
+  background: #EDE6DB;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  margin: 0;
+  padding-top: 50px;
+}
+
+/* App Container  */
+.app {
+  background: #417D7A;
+  padding: 25px 30px;
+  border-radius: 12px;
+  width: 340px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/*  Headings */
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #EDE6DB;
+}
+
+/*  Input Row  */
+.input-row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+input {
+  flex: 1;
+  padding: 8px;
+  border: 2px solid #1D5C63;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+button {
+  padding: 8px 12px;
+  border: none;
+  background: #1D5C63;
+  color: #EDE6DB;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background: #1A3C40;
+}
+
+/*  Weather Info  */
+.weather-info {
+  text-align: center;
+  background: #EDE6DB;
+  padding: 15px;
+  border-radius: 8px;
+  border-left: 5px solid #1D5C63;
+}
+
+.weather-info h2 {
+  margin: 0;
+  color: #1A3C40;
+}
+
+.weather-info p {
+  margin: 6px 0;
+  color: #1D5C63;
+}
+
+.error {
+  color: red;
+  margin-top: 10px;
+}
